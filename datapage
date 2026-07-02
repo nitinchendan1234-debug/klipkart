@@ -1,0 +1,12 @@
+public class Main {
+    public static int addNumbers(int a, int b) {
+        // Adds two numbers and returns the result
+        return a + b;
+    }
+
+    public static void main(String[] args) {
+        int result = addNumbers(5, 3);
+        System.out.println("The result is: " + result);
+    }
+}
+
